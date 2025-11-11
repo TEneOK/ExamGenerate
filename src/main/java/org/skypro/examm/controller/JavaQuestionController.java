@@ -1,8 +1,11 @@
 package org.skypro.examm.controller;
 
-import org.skypro.exam.model.Question;
-import org.skypro.exam.service.JavaQuestionService;
-import org.springframework.web.bind.annotation.*;
+import org.skypro.examm.model.Question;
+import org.skypro.examm.service.JavaQuestionService;
+import org.springframework.web.bind.annotation.GetMapping;
+import org.springframework.web.bind.annotation.RequestMapping;
+import org.springframework.web.bind.annotation.RequestParam;
+import org.springframework.web.bind.annotation.RestController;
 
 import java.util.Collection;
 
@@ -27,9 +30,7 @@ public class JavaQuestionController {
                                    @RequestParam String answer) {
         Question questionToRemove = new Question(question, answer);
         Question removed = javaQuestionService.remove(questionToRemove);
-        if (removed == null) {
-            throw new IllegalArgumentException("Вопрос не был найден");
-        }
+
         return removed;
     }
 

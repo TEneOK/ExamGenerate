@@ -1,6 +1,6 @@
 package org.skypro.examm.service;
 
-import org.skypro.exam.model.Question;
+import org.skypro.examm.model.Question;
 import org.springframework.http.HttpStatus;
 import org.springframework.stereotype.Service;
 import org.springframework.web.server.ResponseStatusException;

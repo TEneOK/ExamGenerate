@@ -1,6 +1,6 @@
 package org.skypro.examm.service;
 
-import org.skypro.exam.model.Question;
+import org.skypro.examm.model.Question;
 import org.springframework.stereotype.Service;
 
 import java.util.*;
@@ -28,7 +28,7 @@ public class JavaQuestionService implements QuestionService {
         if (questions.remove(question)) {
             return question;
         }
-        return null;
+        throw new IllegalArgumentException("Вопрос не был найден");
     }
 
     @Override

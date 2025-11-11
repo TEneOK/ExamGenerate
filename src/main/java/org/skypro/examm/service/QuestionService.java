@@ -1,6 +1,6 @@
 package org.skypro.examm.service;
 
-import org.skypro.exam.model.Question;
+import org.skypro.examm.model.Question;
 
 import java.util.Collection;
 

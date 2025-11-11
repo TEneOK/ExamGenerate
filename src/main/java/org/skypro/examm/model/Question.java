@@ -3,7 +3,7 @@ package org.skypro.examm.model;
 import java.util.Objects;
 
 public class Question {
-    private final String  question;
+    private final String question;
     private final String answer;
 
     public Question(String question, String answer) {
